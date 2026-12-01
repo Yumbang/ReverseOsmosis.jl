@@ -56,7 +56,7 @@ Tracks both membrane resistance and deposited cake layer properties.
 ## Membrane Properties (mutable for fouling)
 - `R_m::Float64`: Intrinsic membrane resistance [m⁻¹]
 - `R_c::Float64`: Cake layer resistance [m⁻¹]
-- `B::Float64`: Salt permeability coefficient [kg/m²·s]
+- `B::Float64`: Salt permeability coefficient [m/s]
 - `cake_thickness::Float64`: Accumulated cake layer thickness [m]
 - `k_fp::Float64`: Fouling propensity coefficient [-]
 
@@ -222,7 +222,7 @@ Implements solution-diffusion model with cake layer fouling capability.
 - `height::Float64`: Feed channel height [m]
 - `width::Float64`: Membrane rolled width [m]
 - `R_m::Float64`: Intrinsic membrane resistance [m⁻¹]
-- `B::Float64`: Salt permeability coefficient [kg/m²·s]
+- `B::Float64`: Salt permeability coefficient [m/s]
 - `k_fp::Float64`: Fouling propensity coefficient [-]
 - `spacer_resistance::Float64`: Feed spacer resistance coefficient [-]
 
@@ -241,7 +241,7 @@ membrane = pristine_membrane2(
     7e-4,    # 0.7 mm channel height
     37.0/1.016,    # Channel width [m] = 37 m² membrane area / 1.016 m length
     1.5e15,  # Membrane resistance [m⁻¹]
-    3.5e-8,  # Salt permeability [kg/m²·s]
+    3.5e-8,  # Salt permeability [m/s]
     0.8,     # Fouling propensity
     16.0     # Spacer resistance
 )
@@ -329,7 +329,7 @@ Implements solution-diffusion model with cake layer fouling capability.
 - `height::Float64`: Feed channel height [m]
 - `width::Float64`: Membrane rolled width [m]
 - `R_m::Float64`: Intrinsic membrane resistance [m⁻¹]
-- `B::Float64`: Salt permeability coefficient [kg/m²·s]
+- `B::Float64`: Salt permeability coefficient [m/s]
 - `k_fp::Float64`: Fouling propensity coefficient [-]
 - `spacer_resistance::Float64`: Feed spacer resistance coefficient [-]
 

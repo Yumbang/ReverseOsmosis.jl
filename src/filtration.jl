@@ -199,7 +199,7 @@ function k_CEMT(u, H, W, μ, ρ, ϵ, δ)
     D_c = D_b * ϵ / τ_c                 # Diffusivity of solute within cake layer [m²/s]
     ν   = μ / ρ                         # Kinematic viscosity of water [m²/s]
     dh  = 2 * W * H / (W + H)           # Hydraulic diameter of the spacer channel [m]
-    Re  = (4 * dh * u) / ν              # Reynolds number [-]
+    Re = dh * u / ν                    # Reynolds number [-]
     Sc  = ν / D_b                       # Schmidt number  [-]
     Sh  = 0.065 * Re^0.875 * Sc^0.25    # Sherwood number [-]
     k   = Sh * D_b / dh                 # Mass transfer coefficient [m/s]
